@@ -1,5 +1,5 @@
 // Keeps the gym log working offline. Bump the version when the app files change.
-const CACHE = 'gymlog-v1';
+const CACHE = 'gymlog-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
