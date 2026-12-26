@@ -1,6 +1,6 @@
 // Keeps the whole app on the phone so it works with no signal.
 // When any file changes, change the number here so phones pick up the new version.
-const CACHE = 'gymlog-v3';
+const CACHE = 'gymlog-v4';
 const FILES = [
   "./",
   "index.html",
