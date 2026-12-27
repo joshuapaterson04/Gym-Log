@@ -24,7 +24,7 @@ Backup files hold personal data. Don't upload them here, because this repository
 | `storage.js` | saving, backups and the upgrade from the first version |
 | `scan.js`, `zxing.js`, `zxing.wasm` | the barcode scanner |
 | `foods.tsv`, `shops.tsv` | the food lists |
-| `sw.js` | keeps the app on the phone. Change the number in `gymlog-v4` whenever any file changes |
+| `sw.js` | keeps the app on the phone. Change the number in `gymlog-v5` whenever any file changes |
 
 ## Credits
 

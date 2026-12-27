@@ -1,9 +1,6 @@
-/* the programmes a new phone starts with. Nothing you log is ever kept here */
+/* the programmes a new phone starts with, with no weights filled in. Nothing you log is ever kept here */
 const START={
- "pins": [
-  "bc2",
-  "bc1"
- ],
+ "pins": [],
  "sessions": [],
  "pain": [],
  "rehab": [],
@@ -143,7 +140,7 @@ const START={
       {
        "id": "bc2",
        "name": "Bench clusters: doubles",
-       "w": 117.5,
+       "w": null,
        "s": [
         2,
         2,
@@ -162,7 +159,7 @@ const START={
       {
        "id": "bc1",
        "name": "Bench clusters: singles",
-       "w": 122.5,
+       "w": null,
        "s": [
         1,
         1,
@@ -374,7 +371,7 @@ const START={
       {
        "id": "lbsq",
        "name": "Low-bar back squat",
-       "w": 130,
+       "w": null,
        "s": [
         4,
         4,
@@ -387,7 +384,7 @@ const START={
         "adductors": 1,
         "lowerBack": 0.5
        },
-       "note": "Start at 130–137.5 kg. Add 2.5 kg a week if every rep is good",
+       "note": "Pick a weight you can do for every rep. Add 2.5 kg a week if every rep is good",
        "rest": 240
       },
       {
@@ -499,7 +496,7 @@ const START={
       {
        "id": "bc2",
        "name": "Bench clusters: doubles",
-       "w": 115,
+       "w": null,
        "s": [
         2,
         2,
@@ -519,7 +516,7 @@ const START={
       {
        "id": "bc1",
        "name": "Bench clusters: singles",
-       "w": 117.5,
+       "w": null,
        "s": [
         1,
         1,
@@ -593,20 +590,20 @@ const START={
       {
        "id": "wcmj",
        "name": "Weighted countermovement jump",
-       "w": 8,
+       "w": null,
        "s": [
         3,
         3,
         3
        ],
        "m": {},
-       "note": "8–10 kg dumbbell in each hand",
+       "note": "Light dumbbell in each hand",
        "rest": 120
       },
       {
        "id": "tbar",
        "name": "Trap-bar deadlift",
-       "w": 90,
+       "w": null,
        "s": [
         3,
         3,
@@ -622,7 +619,7 @@ const START={
         "traps": 0.5,
         "forearms": 0.5
        },
-       "note": "90–100 kg, light and fast",
+       "note": "Light and fast",
        "rest": 180
       },
       {
@@ -779,7 +776,7 @@ const START={
       {
        "id": "bvol",
        "name": "Bench press",
-       "w": 90,
+       "w": null,
        "s": [
         6,
         6,
@@ -792,7 +789,7 @@ const START={
         "frontDelt": 0.5,
         "triceps": 0.5
        },
-       "note": "90–95 kg",
+       "note": "Lighter than your clusters",
        "rest": 180
       },
       {
